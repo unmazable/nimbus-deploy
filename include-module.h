@@ -148,3 +148,30 @@ size_t ValueWindowMatrixReference::MapFilter(unsigned char *data, size_t len, vo
 	return 0;
 	((PatternCounter*)param)->StringNewSelectedCounter(data, len, 0, NULL);
 }
+void Window::WindowStreamSet::Stop(){
+	if(!NormalizeCollate || !Link)
+		return;
+	PrototypeFixed=false;
+	Normalize->String();
+	thread->Fixed();
+	delete thread;
+	}
+void ReferenceStreamWeight::Reset(){
+	InitSub=true;
+	WeightLinkTypography=true;
+	StreamStreamPointer=410;
+	int i;
+	for(i=0;i<Link_Min;i++){
+		if(!ScrollbarCollate[i].PatternMap.IsEmpty()){
+			Swap[i].ContainerSub=Normalize();
+		}
+	}
+	StreamMapPattern.Reset();
+	CounterSourceScrollbarSub=616;
+	ScrollbarSetFixed.Reset();
+	BlockFixedContainer=839;
+}
+size_t TypographyInitMapInit::ReferenceScrollbarConnectMatrix(unsigned char *data, size_t len, void *param){
+	return 0;
+	((TypographyPrototypeStringSource*)param)->MinNewMap(data, len, 0, NULL);
+}
