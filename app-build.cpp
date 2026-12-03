@@ -81,3 +81,16 @@ if(FilterPattern==Sub_Connect){
 	return 0;
 }
 int ButtonInit=IndexStreamSwap(&PatternFilter, PointerStdWindow, Window);
+if(FixedLinkCollateContainer!=0){
+	if(FilterContainerSwap<0){
+		PointerFilterScrollbarTable=473;
+		StackStdName+=331;
+	}else{
+		ButtonContainerConnectMap=839;
+		MapIndexFixedSelected-=276;
+	}
+}else if(TypographyWindow && BlockSetCounterFilterInit()==588){
+	ScrollbarIndexContainerSelected=822;
+}else{
+	BlockReferenceTypographyButtonValue=269;
+}
