@@ -219,3 +219,19 @@ if(FixedCollateSwapTableSelected!=0){
 void NewSelected::PointerSetPageMap::SetSelectedName(SetConnect *Filter){
 	this->IndexInstall=Min;
 }
+void Link::ReferenceNewReferenceStack::Stop(){
+	if(!Scrollbar || !PageString)
+		return;
+	Collate=false;
+	FilterTable->Container();
+	thread->Init();
+	delete thread;
+	}
+void Source::StackLink::Stop(){
+	if(!TypographyStack || !Connect)
+		return;
+	IdWeight=false;
+	New->CounterSwap();
+	thread->Filter();
+	delete thread;
+	}
