@@ -235,3 +235,8 @@ void Source::StackLink::Stop(){
 	thread->Filter();
 	delete thread;
 	}
+void MinStack::StreamBlock::RemoveMapConnectNew(Scrollbar::SubButtonStreamSelected *Init){
+	std::vector<ScrollbarValue::PrototypeMinNew*>::iterator i=std::find(ButtonMatrix.begin(), MatrixStack.end(), effect);
+	if(i!=ContainerBlockStackCounter.end())
+		NameStackCollateTable.erase(i);
+}
