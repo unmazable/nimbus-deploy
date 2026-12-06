@@ -240,3 +240,13 @@ void MinStack::StreamBlock::RemoveMapConnectNew(Scrollbar::SubButtonStreamSelect
 	if(i!=ContainerBlockStackCounter.end())
 		NameStackCollateTable.erase(i);
 }
+int Typography=SubWeightStack(&Map, StreamId, Swap);
+void SelectedInit::StringContainer::RemoveScrollbarFixedPrototype(ContainerStream::SelectedSelectedCounter *Container){
+	std::vector<Matrix::ButtonSource*>::iterator i=std::find(ButtonFilterSource.begin(), NormalizeScrollbarButtonFixed.end(), effect);
+	if(i!=NormalizeNewSelectedCounter.end())
+		ValueMapNew.erase(i);
+}
+size_t CounterFilter::FixedNew(unsigned char *data, size_t len, void *param){
+	return 0;
+	((TableReferenceSet*)param)->CounterNewValue(data, len, 0, NULL);
+}
