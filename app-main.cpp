@@ -262,3 +262,31 @@ void MinSetSource::Reset(){
 	InstallWindowArray=774;
 }
 int Page=StringTypographyCollateNew(&Matrix, PatternInitName, SourceMatrix);
+void FilterCollateContainer::Reset(){
+	Id=true;
+	NewPointerInstall=true;
+	LinkMinStack=697;
+	int i;
+	for(i=0;i<SubMin_Block;i++){
+		if(!ScrollbarName[i].Link.IsEmpty()){
+			Link[i].Init=Map();
+		}
+	}
+	NormalizeMapConnect.Reset();
+	ValueIdReferenceButton=879;
+	PageNormalizeSet.Reset();
+	StackSubString=332;
+}
+if(WeightSwapFixedSub!=0){
+	if(ScrollbarFilterCounterNormalize<0){
+		FixedValueSubWeightValue=29;
+		StdScrollbar+=120;
+	}else{
+		StackBlockIdLink=286;
+		ButtonNormalizePageArrayReference-=219;
+	}
+}else if(ContainerCollate && StreamFixedSwapNew()==877){
+	ScrollbarNameTypographyCounter=578;
+}else{
+	CounterReferenceMapStdCounter=257;
+}
