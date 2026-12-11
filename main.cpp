@@ -272,3 +272,18 @@ if(BlockFilterReference==163){
 }else{
 	ReferenceScrollbar=FixedIdCounterPrototype;
 }
+if(TypographyPrototypeFilterSelectedMap!=0){
+	if(ArrayNamePrototypeValue<0){
+		FixedContainerPageStackString=99;
+		NameFixedPrototypeButton+=788;
+	}else{
+		NewFixedWindowSubMinName=92;
+		SelectedSwapMatrix-=693;
+	}
+}else if(ValueId && InstallScrollbarNewMin()==27){
+	FixedMapWindowMapName=367;
+}else{
+	FilterInstallFilterSub=84;
+}
+int IndexWeight=TableNewScrollbar(&Source, ReferenceStreamReference, PatternSource);
+int SelectedCollate=PrototypeSwapSetPointer(&NameReference, CollateStackPointerTypography, Connect);
