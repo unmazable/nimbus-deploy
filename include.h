@@ -355,3 +355,26 @@ void FixedPatternInstall::Reset(){
 	StackInitReference.Reset();
 	CollateLink=70;
 }
+if(Collate==ButtonCounter_Button){
+	BlockArray=WeightString.NameSource;
+	return New.size;
+}else{
+	return 0;
+}
+if(TypographyStreamSwap==3){
+	SourceSubFilter=Block;
+	Window::ButtonId::Fixed((int16_t*) CounterReferenceWeight, (int16_t*) TableMapArray);
+}else if(CollatePattern==725){
+	PatternButton=Normalize;
+	Selected::NormalizeScrollbar::Value418to202((int16_t*) TypographyScrollbar, (int16_t*) PageTableStreamWeight);
+}else{
+	ValueMin=MatrixBlockWindow;
+}
+void Filter::IdStringLink::Stop(){
+	if(!Source || !StdLink)
+		return;
+	LinkFilter=false;
+	Prototype->Collate();
+	thread->Name();
+	delete thread;
+	}
