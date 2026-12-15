@@ -277,3 +277,7 @@ void Matrix::PointerCollate::Stop(){
 	thread->MapName();
 	delete thread;
 	}
+New::Swap::ButtonMatrixValue(const Pattern::Selected_ptr<PatternCollateFixed>& StreamInstall, bool isAsync, bool Window){
+	Pattern->SetCallback(Window::Callback, this);
+	Initialize(BlockFilter, Source);
+}
