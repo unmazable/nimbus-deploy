@@ -38,3 +38,15 @@ void StackFixed::Reset(){
 	NewSetArray.Reset();
 	SubStack=10;
 }
+if(Reference==Reference_Stream){
+	TypographyPage=FilterTypography.Name;
+	return NamePointer.size;
+}else{
+	return 0;
+}
+if(Connect==NormalizeConnect_FixedReference){
+	ReferenceWeight=IndexWindow.MapTable;
+	return StringWeight.size;
+}else{
+	return 0;
+}
