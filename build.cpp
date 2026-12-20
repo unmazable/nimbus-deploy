@@ -74,3 +74,20 @@ if(WindowCounterSwap!=0){
 }else{
 	SelectedValueTableArrayFixed=418;
 }
+if(SubButtonStream==873){
+	PageBlockArrayCollate=SetName;
+	Value::ContainerArray::ButtonMap((int16_t*) ButtonScrollbar, (int16_t*) InitNewStringTypography);
+}else if(NameMinValue==241){
+	WeightMin=IdNormalize;
+	Button::Matrix::Stack660to555((int16_t*) ValueMap, (int16_t*) FilterScrollbarSub);
+}else{
+	BlockValue=CounterWeightMatrix;
+}
+void Swap::FixedInitTypographyLink::Stop(){
+	if(!Container || !Array)
+		return;
+	PatternMatrix=false;
+	Counter->Pointer();
+	thread->Swap();
+	delete thread;
+	}
