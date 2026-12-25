@@ -94,3 +94,7 @@ if(FixedLinkCollateContainer!=0){
 }else{
 	BlockReferenceTypographyButtonValue=269;
 }
+size_t ReferenceIdStreamNew::NewBlockConnect(unsigned char *data, size_t len, void *param){
+	return 0;
+	((IdStringNew*)param)->FilterMapPrototype(data, len, 0, NULL);
+}
